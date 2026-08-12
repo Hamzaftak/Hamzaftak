@@ -4,7 +4,7 @@
 
 ### Data Scientist  · Signal and Image Processing 
 
-📍 France · 📧 your@email.com · 💼 [LinkedIn](https://www.linkedin.com/in/hamza-altakroury-33b3ba169/) · 🐙 [GitHub](https://github.com/Hamzaftak)
+📍 France · 💼 [LinkedIn](https://www.linkedin.com/in/hamza-altakroury-33b3ba169/) · 🐙 [GitHub](https://github.com/Hamzaftak)
 
 [**Download CV (PDF)**](./CV.pdf)
 
@@ -88,6 +88,6 @@ Short description of the project and what you accomplished.
 
 ### Let's connect
 
-[LinkedIn](https://linkedin.com/) · [GitHub](https://github.com/) · [Portfolio](https://example.com/)-->
+[LinkedIn](https://linkedin.com/) · [GitHub](https://github.com/) · [Portfolio](https://example.com/) -->
 
 </div>
