@@ -4,7 +4,7 @@
 
 ### Data Scientist  · Signal and Image Processing 
 
-📍 France · 📧 your@email.com · 💼 [LinkedIn](www.linkedin.com/in/hamza-altakroury-33b3ba169) · 🐙 [GitHub](https://github.com/Hamzaftak)
+📍 France · 📧 your@email.com · 💼 [LinkedIn](https://www.linkedin.com/in/hamza-altakroury-33b3ba169/) · 🐙 [GitHub](https://github.com/Hamzaftak)
 
 [**Download CV (PDF)**](./CV.pdf)
 
