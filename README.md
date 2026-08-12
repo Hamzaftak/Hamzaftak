@@ -1,16 +1,93 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Hamzaftak/Hamzaftak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hamza ALTAKROURY
 
-Here are some ideas to get you started:
+### Data Scientist  · Signal and Image Processing 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 France · 📧 your@email.com · 💼 LinkedIn · 🐙 GitHub
+
+[**Download CV (PDF)**](./CV.pdf)
+
+</div>
+
+---
+
+## 👋 About Me
+
+Electrical Engineer specializing in Signal and Image Processing (PhD)
+Director of Innovation and Data Strategy – Head of Project Management : CLINICOG - NANCY, FR
+Research interests: EEG signal processing and cognitive symptoms
+
+
+---
+
+<!--## 💼 Experience
+
+### Software Engineer — Company Name
+**2024 — Present · France**
+
+- Built ...
+- Developed ...
+- Improved ...
+- Collaborated with ...
+
+### Software Developer — Previous Company
+**2022 — 2024**
+
+- ...
+- ...
+
+---
+
+## 🛠️ Skills
+
+| Area | Technologies |
+|---|---|
+| Languages | Python · JavaScript · TypeScript · Java |
+| Frontend | React · Next.js · HTML · CSS |
+| Backend | Node.js · FastAPI · Django |
+| Databases | PostgreSQL · MongoDB |
+| DevOps | Docker · GitHub Actions · AWS |
+
+---
+
+## 🚀 Selected Projects
+
+### Project Name
+Short description of the project and what you accomplished.
+
+**Tech:** `Python` `FastAPI` `PostgreSQL` `Docker`
+
+[View project →](https://github.com/...)
+
+---
+
+## 🎓 Education
+
+### Master's Degree in Computer Science
+**University Name · 2020 — 2022**
+
+---
+
+## 🏆 Certifications
+
+- Certification Name — Organization
+- Certification Name — Organization
+
+---
+
+## 🌍 Languages
+
+🇫🇷 French — Native  
+🇬🇧 English — Professional  
+🇩🇪 German — Basic
+
+---
+
+<div align="center">
+
+### Let's connect
+
+[LinkedIn](https://linkedin.com/) · [GitHub](https://github.com/) · [Portfolio](https://example.com/)-->
+
+</div>
